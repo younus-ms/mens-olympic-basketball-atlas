@@ -1,5 +1,8 @@
 # أطلس كرة السلة الأولمبية للرجال — Men's Olympic Basketball Atlas
 
+**أسئلة يجيبها:** هل اتسعت الفجوة بين الفرق؟ وأي المنتخبات تسجل من الخارج أكثر؟
+**Questions it answers:** Did the gap between teams widen, and which sides score more from outside?
+
 > **البيانات غير مضمّنة في هذا المستودع** — ترخيص المصدر لا يسمح بإعادة توزيع البيانات. الكود وسكربتات البناء والتحليلات موجودة كاملة، وطريقة تنزيل البيانات من المصدر مشروحة في قسم تحديث البيانات أدناه.
 > **The data is not included in this repository** — the source licence does not permit redistribution. The code, build scripts and analyses are complete; how to fetch the data yourself is described in the data-refresh section below.
 
@@ -49,3 +52,17 @@ One offline, self-contained analysis app for the men's Olympic basketball data f
 **Verification**: 25 figures recomputed by an independent script from the raw files and matched against what the page actually prints in headless Chrome (25/25); a self-test clicking every screen, control and analysis in both languages with zero JavaScript errors; screenshots reviewed by eye.
 
 Counts: 19 tournaments, 914 games, 258 team-editions, 3,068 player rows, 109 analyses, 4 simulations, 14 screenshots.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+```
+
+البيانات غير مضمّنة هنا، فالسكربت يتأكد من بايثون ويترجم سكربتات البناء ويطبع أمر البناء `python3 build/fetch.py` بعد تنزيل البيانات من المصدر.
+
+```bash
+bash run.sh
+```
+
+The data is not included, so the script checks python3, compiles the build scripts and prints the build command `python3 build/fetch.py` to run after fetching the data from the source.
